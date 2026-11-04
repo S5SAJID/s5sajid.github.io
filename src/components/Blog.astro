@@ -28,7 +28,7 @@ const posts = allPosts
         
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             {posts.map((post) => (
-                <a href={`/blog/${post.slug}`} class="blog-card p-6 group">
+                <a href={`/blog/${post.slug}/`} class="blog-card p-6 group">
                     <span class="text-xs tracking-widest">{post.data.category}</span>
                     <h3 class="text-xl font-bold mt-2 mb-4 group-hover:underline">{post.data.title}</h3>
                     <p class="text-sm mb-4">{post.data.description}</p>
@@ -39,7 +39,7 @@ const posts = allPosts
         
         {showViewAll && (
             <div class="text-center">
-                <a href="/blog" class="inline-block px-6 py-3 border border-black hover:bg-black hover:text-white transition-all duration-300">
+                <a href="/blog/" class="inline-block px-6 py-3 border border-black hover:bg-black hover:text-white transition-all duration-300">
                     Read All Articles
                 </a>
             </div>
