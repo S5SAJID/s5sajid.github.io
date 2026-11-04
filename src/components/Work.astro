@@ -84,7 +84,7 @@ const projectCardBoxShadow = isPage ? "0px 0px 0px #000" : "8px 8px 0px #000"
             <div class="flex gap-3">
               {project.data.caseStudyEnabled && (
                 <a
-                  href={"/projects/" + project.slug}
+                  href={"/projects/" + project.slug + "/"}
                   class="text-sm font-medium underline"
                 >
                   View Case Study →
@@ -109,7 +109,7 @@ const projectCardBoxShadow = isPage ? "0px 0px 0px #000" : "8px 8px 0px #000"
       showViewAll && (
         <div class="text-center">
           <a
-            href="/projects"
+            href="/projects/"
             class="inline-block px-6 py-3 border border-black hover:bg-black hover:text-white transition-all duration-300"
           >
             View All Projects
