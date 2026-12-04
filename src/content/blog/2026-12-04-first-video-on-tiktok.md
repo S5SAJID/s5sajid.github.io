@@ -4,10 +4,10 @@ description: >-
   Huge shoutout to my buddies on TikTok for showing up and supporting my product
   launch video, where i appeared on my own, for my product S5POS.
 category: PERSONAL
-date: 2026-12-04
+date: "2026-12-04"
 readTime: "1"
 draft: false
-lastModified: 2026-12-04
+lastModified: "2026-12-04"
 tags:
   - Khalid
   - RafiUllah
